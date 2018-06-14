@@ -1,4 +1,6 @@
 
+![](https://github.com/pbjd/img/blob/master/pbbamify_flow.png)
+
     Usage: pbbamify [options] <ref.fa> <pb.bam>|<pb.fofn>|<pb.xml>
   
     pbbamify converts an arbitray aligned BAM file to a PacBio-compatible BAM
