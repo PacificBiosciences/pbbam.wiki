@@ -1,4 +1,4 @@
-![](https://imgur.com/yIWT0Rz)
+
     Usage: pbbamify [options] <ref.fa> <pb.bam>|<pb.fofn>|<pb.xml>
   
     pbbamify converts an arbitray aligned BAM file to a PacBio-compatible BAM
