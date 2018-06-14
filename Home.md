@@ -1,4 +1,4 @@
 ## Welcome to the pbbam wiki!
 
 ### Tools
-[PBBAMIFY](https://github.com/PacificBiosciences/pbbam/wiki/PBBAMIFY)
+[pbbamify](https://github.com/PacificBiosciences/pbbam/wiki/pbbamify)
